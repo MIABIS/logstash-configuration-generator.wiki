@@ -9,6 +9,8 @@ Each member of the federation will:
 * Allocate a data repository to export the data 
 * Install a program to notify when the data in the repository has changed
 
-The central server of the federation extracts, transforms and loads data from each client in a central index from where data is visualized through a very flexible and advanced visualization  and exploration tool.
+The central server of the federation extracts, transforms and loads data from each client in a central index from where data is visualized through a very flexible and advanced visualization  and exploration tool.![general worflow](https://github.com/MIABIS/wiki-images/blob/master/workflow.png)
+
+
 
 

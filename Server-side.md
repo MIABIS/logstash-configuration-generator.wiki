@@ -4,9 +4,9 @@ The main tasks carried out by the server are:
 
 1. Define the [standard](https://github.com/MIABIS/miabis-mapper/wiki/Standard-files) of the federation
 1. Create the database representing the standard
-1. Provide a web service for easy mapping of the local data to the estandard of the federation
+1. Provide a web service for easy [mapping](https://github.com/MIABIS/miabis-mapper/wiki) of the local data to the estandard of the federation
 1. Provide robust services for data extraction, trasformation and loading
-1. Provide services for data visualization and exploration
+1. Provide services for data visualization, exploration and sharing
 
 The whole framework is mainly based on [Elastic Stack](https://www.elastic.co/products):
 

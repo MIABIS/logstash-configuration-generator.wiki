@@ -7,14 +7,19 @@ The software Federation Framework for data Sharing (F2Share) allows to federate 
 ## General principles
 
 The federation will design its own governance. Nevertheless, there are basic requirements to be able to share data through this federation framework:
-The federation has to design the standard of the federation ([general concept](https://github.com/MIABIS/miabis-mapper/wiki, [example](https://github.com/MIABIS/miabis-mapper/wiki/Standard-files)
+
+The federation has to design the standard of the federation:
+* [general concept](https://github.com/MIABIS/miabis-mapper/wiki) 
+* [example](https://github.com/MIABIS/miabis-mapper/wiki/Standard-files)
 
 Each member of the federation has to:
-* Map its data to the esblished standard 
+* [Map](https://github.com/MIABIS/miabis-mapper/wiki/User-Guide) its data to the esblished standard 
 * Allocate a data repository to export the data 
-* Install a program to notify when the data in the repository has changed
+* Install the program [Filebeat](https://www.elastic.co/downloads/beats/filebeat) to notify when the data in the repository has changed
 
-The central server of the federation extracts, transforms and loads data from each client in a central index from where data is visualized through a very flexible and advanced visualization  and exploration tool.![general worflow](https://github.com/MIABIS/wiki-images/blob/master/workflow.png)
+The central server of the federation extracts, transforms and loads data from each client in a central index from where data is visualized through a very flexible and advanced visualization  and exploration tool.
+
+![general worflow](https://github.com/MIABIS/wiki-images/blob/master/workflow.png)
 
 
 

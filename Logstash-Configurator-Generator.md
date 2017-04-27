@@ -10,3 +10,17 @@ The logstash-configuration-generator program should be located in the server of 
 * A notification should be sent to the member to start the local Filebeat in the client to start listening to the data repository where the data to be shared is located.
 * In the server, 2 instances of Logstash are runing together with one instance of ElasticSearch to procese the beat data and create the index. Kibana is runing as a web service to visualice the index. 
 
+## Command line
+Program name: logstash-configuration-generator <port>,<path-entity>,<prefix>,<path-mapping>,<type>,<deep>,<path-mysql>,<dbname>,<dbuser>,<dbpassword>
+
+### Parameters
+1. port: port used by filebeat in the clients
+1. path-entity: Complete pathto the standard definition entity.json in the the server
+1. prefix: unique prefix used to merge with the key filed in the data to make it uniquely identify documents (rows)
+1. path-mapping: path to the folder where mapping results are stored for the given client
+1. type: Type given to the organization to configure the local filebeat file
+1. deep: deep of the local repository of the client
+1. path-mysql:  Path to the MySQL connector in java
+1. dbname: name of the database
+1. dbuser: root name for the database
+1. dbpassword: password for the root of the database

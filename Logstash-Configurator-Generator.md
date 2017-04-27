@@ -11,7 +11,8 @@ The logstash-configuration-generator program should be located in the server of 
 * In the server, 2 instances of Logstash are runing together with one instance of ElasticSearch to procese the beat data and create the index. Kibana is runing as a web service to visualice the index. 
 
 ## Command line
-Program name: logstash-configuration-generator <port>,<path-entity>,<prefix>,<path-mapping>,<type>,<deep>,<path-mysql>,<dbname>,<dbuser>,<dbpassword>
+
+logstash-configuration-generator < port >,< path-entity >,< prefix >,< path-mapping >,< type >,< deep >,< path-mysql >,< dbname >,< dbuser >,< dbpassword >
 
 ### Parameters
 1. port: port used by filebeat in the clients

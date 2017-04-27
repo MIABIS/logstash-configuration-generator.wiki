@@ -5,6 +5,8 @@ The logstash-configuration-generator program should be located in the server of 
 
 ## Use
 
-Each new member of the federation will map its data to the standard of the federation and provide the management of the federation with the results from the mapping. 
-A server administrator will run the logstash-configuration-generator for each new member. the result of the data will be automatically placed in the configuration folders used by Logstash. 
+* Each new member of the federation will map its data to the standard of the federation and provide the management of the federation with the results from the mapping. 
+* A server administrator will run the logstash-configuration-generator for each new member. the result of the data will be automatically placed in the configuration folders used by Logstash. 
+* A notification should be sent to the member to start the local Filebeat in the client to start listening to the data repository where the data to be shared is located.
+* In the server, 2 instances of Logstash are runing together with one instance of ElasticSearch to procese the beat data and create the index. Kibana is runing as a web service to visualice the index. 
 

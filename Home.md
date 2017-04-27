@@ -21,6 +21,6 @@ The central server of the federation extracts, transforms and loads data from ea
 
 ![general worflow](https://github.com/MIABIS/wiki-images/blob/master/workflow.png)
 
-
+MySQL database is used to pre-process data before creating the ElasticSearch index.
 
 

@@ -13,8 +13,8 @@ Only 4 technical tasks need to be done to integrate a client to a federation:
 
 filebeat:
  prospectors:
-  - paths:      
-      - "C:/dataset/rdconnect/Sample.csv"            
+  paths:      
+      "C:/dataset/rdconnect/Sample.csv"            
     input_type: log
     document_type: rdconnect_data # Type given by the federation
     fields:

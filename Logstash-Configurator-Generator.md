@@ -26,7 +26,6 @@ logstash-configuration-generator < port >,< path-entity >,< prefix >,< path-mapp
 1. dbuser: root name for the database (root)
 1. dbpassword: password for the root of the database (********)
 
-Example command line 
 
 ### Example files generated
 

@@ -7,6 +7,7 @@ This federation framework is intended to be used in environments where heterogen
 1. Provide a web service for easy [mapping](https://github.com/MIABIS/miabis-mapper/wiki) of the local data to the estandard of the federation
 1. Provide robust services for data extraction, trasformation and loading
 1. Provide services for data visualization, exploration and sharing
+1. Provide each data provider with a persistent unique identifier for its data in the federation
 
 The federation need to establish policies to accept or revoque  membership in the federation as well as policies to deal with personal data protection, security, etc. 
 
